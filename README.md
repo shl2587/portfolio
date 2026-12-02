@@ -1,19 +1,25 @@
-# BXAI Lab 연구 대시보드 체험판
+# BXAI Lab 연구 대시보드 — 포트폴리오
 
-금융 시계열 연구 대시보드(finance-dashboard)를 서버 없이 브라우저에서 눌러 보는 정적 사이트.
-종목 · 시세 · 기록은 모두 브라우저에서 만든 가상 데이터다.
+GitHub Pages에 그대로 올리는 정적 사이트. 빌드 단계는 없다.
 
-## 구성
-
-| 파일 | 내용 |
+| 경로 | 내용 |
 | --- | --- |
-| `index.html` | 진입점. 차트 라이브러리(lightweight-charts 4.2.0)는 unpkg에서 받는다 |
-| `css/app.css` | 실제 프론트와 같은 색 토큰 · 레이아웃 |
-| `js/core.js` | 가상 종목 · 시세, 보조지표 계산, 모달 · 토스트 |
-| `js/chart.js` | 마켓 차트 |
-| `js/research.js` | 학습 · 학습 모듈 · 데이터 · 실행 노드 화면과 가상 엔진 |
-| `js/intro.js` | 소개 (구조도 · 기술 · 설계 결정 · 릴리스) |
-| `js/app.js` | 사이드 메뉴 · 테마 · 해시 라우팅 (`#chart`, `#runs` …) |
+| `index.html` · `css/` · `js/` | 소개 페이지 (구조도 · 기술 · 설계 결정 · 릴리스, 체험판으로 가는 링크) |
+| `app/` | **체험판** — 실제 프론트(finance-dashboard/frontend)를 `npm run build:demo`로 빌드한 결과. 서버 응답만 브라우저 안의 가상 API로 바꿨다 |
+| `assets/` | 소개 페이지의 글꼴 · 아이콘 (SIL OFL, `assets/fonts/README.md`) |
+
+종목 · 시세 · 기록은 모두 가상이다. 체험판 주소는 해시 라우팅이라 `app/#/research/data`처럼 바로 걸 수 있다.
+
+## 체험판 다시 만들기
+
+finance-dashboard의 프론트가 바뀌면:
+
+```
+cd finance-dashboard/frontend
+npm run build:demo          # dist-demo/에 나온다
+```
+
+`dist-demo/`의 내용을 이 레포의 `app/`에 통째로 덮어쓴다.
 
 ## 로컬에서 보기
 
@@ -23,4 +29,4 @@ py -m http.server 5190 --directory .
 
 ## GitHub Pages
 
-레포 Settings › Pages › Source를 `main` 브랜치 `/ (root)`로 두면 된다. 빌드 단계는 없다.
+레포 Settings › Pages › Source를 `main` 브랜치 `/ (root)`로 둔다.

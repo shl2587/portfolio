@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CFyIXerF.js";import{u as t}from"./Icons-35FkEH-D.js";var n=e();function r({label:e,children:r}){return(0,n.jsxs)(`span`,{className:`tip`,children:[(0,n.jsx)(`button`,{type:`button`,className:`tipb`,"aria-label":e,children:(0,n.jsx)(t,{})}),(0,n.jsx)(`span`,{className:`tipp`,role:`note`,children:r})]})}export{r as t};

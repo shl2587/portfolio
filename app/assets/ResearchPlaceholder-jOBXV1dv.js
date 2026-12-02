@@ -1,0 +1,1 @@
+import{d as e,t}from"./jsx-runtime-CFyIXerF.js";var n=t(),r={"/research/backtest":`백테스트`,"/research/paper":`논문`};function i(){let{pathname:t}=e();return(0,n.jsx)(`div`,{className:`page`,children:(0,n.jsxs)(`div`,{className:`placeholder`,children:[(0,n.jsx)(`h1`,{children:r[t]??`연구 대시보드`}),(0,n.jsx)(`span`,{children:`준비 중인 화면입니다`})]})})}export{i as ResearchPlaceholder};

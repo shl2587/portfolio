@@ -137,8 +137,8 @@
         <div>
           <div class="eyebrow">BXAI Lab · 금융 시계열 연구 플랫폼</div>
           <h1>시세를 모으고, 모델을 돌리고, 결과를 차트 위에서 본다</h1>
-          <p>연구실이 쓰는 금융 시계열 연구 대시보드. 시장 데이터 수집 관제, 계정별 학습 모듈 배포와 실행, 보조지표 차트를 한 웹 앱에 묶었다. 아래 화면은 실제 서비스의 구성과 동작을 서버 없이 옮긴 체험판이다</p>
-          <div class="ctas"><a class="btn pri" href="#chart">마켓 차트 열기</a><a class="btn" href="#runs">학습 돌려 보기</a><a class="btn" href="#data">수집 관제 보기</a></div>
+          <p>연구실이 쓰는 금융 시계열 연구 대시보드. 시장 데이터 수집 관제, 계정별 학습 모듈 배포와 실행, 보조지표 차트를 한 웹 앱에 묶었다. 체험판은 실제 프론트엔드를 그대로 빌드하고 서버 응답만 브라우저 안의 가상 API로 바꾼 것이다</p>
+          <div class="ctas"><a class="btn pri" href="app/#/chart">체험판 열기</a><a class="btn" href="app/#/research">연구 대시보드</a><a class="btn" href="#intro-arch">구조 보기</a></div>
         </div>
         <div class="heroart"><div class="cap"><span>한빛전자 · 1일봉 (가상)</span><span style="color:var(--pred)">— 모델 예측 (테스트 구간)</span></div><canvas id="hero-cv" aria-hidden="true"></canvas></div>
       </section>
@@ -153,14 +153,14 @@
 
       <section class="sec">
         <h2>직접 눌러 보기</h2>
-        <p class="lead">모든 화면이 브라우저 안의 가상 데이터로 움직인다. 값을 바꾸고, 학습을 돌리고, 패키지를 올려 봐도 된다</p>
+        <p class="lead">실제 서비스와 같은 화면이다. 데이터는 가상이고, 값을 바꾸고 학습을 돌리고 패키지를 올려 봐도 된다 (새로고침하면 처음으로)</p>
         <div class="tour">
-          <a href="#chart"><span class="h">${T.chart}마켓 차트</span><span class="d">봉 전환, 보조지표 12종 추가 · 기간 조정, 하위 지표 칸 세 개까지, 매수 · 매도 시그널, 한국식 · 해외식 색</span><span class="try">열기 →</span></a>
-          <a href="#runs"><span class="h">${T.flask}학습</span><span class="d">module.toml 선언으로 만든 설정 폼으로 학습을 시작하고, 진행 · 손실 곡선 · 예측 · 보고서를 본다</span><span class="try">열기 →</span></a>
-          <a href="#modules"><span class="h">${T.box}학습 모듈</span><span class="d">패키지 업로드와 검사, 노드별 설치 · 전환 · 삭제, 실행기 오류 코드와 재시도</span><span class="try">열기 →</span></a>
-          <a href="#data"><span class="h">${T.db}데이터</span><span class="d">나라 › 시장 › 종목 트리, 종목 등록과 보관 일수, 실시간 수집 로그, 과거 채우기 장부</span><span class="try">열기 →</span></a>
-          <a href="#nodes"><span class="h">${T.node}실행 노드</span><span class="d">노드 등록과 이름 잠금, 한 번만 보이는 토큰 발급, 설치가 남은 노드는 지울 수 없음</span><span class="try">열기 →</span></a>
-          <a href="#intro-arch"><span class="h">${T.chart}구조</span><span class="d">API 서버 · Redis · 실행 노드 · DB가 어떻게 이어지고 어떻게 배포되는지</span><span class="try">아래로 →</span></a>
+          <a href="app/#/chart"><span class="h">${T.chart}마켓 차트</span><span class="d">봉 9종 전환, 보기 범위, 보조지표 27종 추가와 설정, 매수 · 매도 시그널, 관심 종목. 짧은 봉은 마지막 봉이 실시간으로 움직인다</span><span class="try">열기 →</span></a>
+          <a href="app/#/research"><span class="h">${T.flask}연구 대시보드</span><span class="d">진행 중 학습, 최근 성적, 데이터 최신성, 수집 기록을 한 화면에서 본다</span><span class="try">열기 →</span></a>
+          <a href="app/#/research/data"><span class="h">${T.db}데이터 · 데이터 모듈</span><span class="d">기간 수집 집계, 나라 › 시장 › 종목 수집 대상, 과거 채우기 장부, 수집 실행기 버전 · 일정 · 로그</span><span class="try">열기 →</span></a>
+          <a href="app/#/research/modules"><span class="h">${T.box}학습 모듈</span><span class="d">패키지 업로드, 노드별 설치 · 전환 · 삭제, 실행 설정값 폼으로 시작, 실행 로그와 오류 코드</span><span class="try">열기 →</span></a>
+          <a href="app/#/research/results?run=19"><span class="h">${T.chart}학습 결과 · 보고서</span><span class="d">지표 · 손실 곡선 · 표 · 메모를 보고, 템플릿으로 짠 보고서를 읽는다</span><span class="try">열기 →</span></a>
+          <a href="app/#/admin/runtime"><span class="h">${T.node}관리</span><span class="d">계정 · 종목 · 버전 현황 · 보고서 템플릿 · 환경설정(실행 노드 등록과 토큰 발급)</span><span class="try">열기 →</span></a>
         </div>
       </section>
 
@@ -206,5 +206,6 @@
     $('a[href="#intro-arch"]', el).onclick = (e) => { e.preventDefault(); $('#intro-arch', el).scrollIntoView({ behavior: 'smooth' }); };
   }
 
+  Lab.pages = Lab.pages || {};
   Lab.pages.intro = { render };
 })(window.Lab);
